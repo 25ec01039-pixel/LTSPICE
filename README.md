@@ -1,6 +1,6 @@
 # LTspice MOSFET Characterisation and CMOS Inverter
 
-**Course:** EC2L104 --- Introduction to EDA Tools\
+**Course:**  Introduction to EDA Tools\
 **Project:** LTspice Exercise Report\
 **Technology:** 65 nm PTM MOSFET model card
 
@@ -121,5 +121,5 @@ displays a placeholder when an expected image is missing.
 
 ## Author
 
-**Tuladhar Reddy Madireddi**\
-**Roll No.:** 25EC01048
+**SAKSHAM RAJ MITTAL**\
+**Roll No.:** 25EC01039
